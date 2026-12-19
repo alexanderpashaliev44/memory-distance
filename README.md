@@ -1,4 +1,4 @@
-# `memory-distance` — GPU Memory Hierarchy & Roofline Benchmark
+<h1><img src="./assets/icon.png" alt="memory-distance icon" width="40" align="absmiddle" /> <code>memory-distance</code> — GPU Memory Hierarchy &amp; Roofline Benchmark</h1>
 
 A bare-metal GPU microbenchmark suite that measures clock-cycle access latency, sustained bandwidth, and compute roofline limits across the GPU memory hierarchy (`Registers` $\rightarrow$ `On-Chip Shared SRAM` $\rightarrow$ `L1 Cache` $\rightarrow$ `L2 Cache` $\rightarrow$ `GDDR5 VRAM` $\rightarrow$ `PCIe 2.0`).
 
