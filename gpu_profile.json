@@ -1,0 +1,366 @@
+{
+  "schema_version": "2.0",
+  "timestamp_utc": "2026-12-21T14:56:38Z",
+  "hardware": {
+    "adapter_index": 0,
+    "name": "NVIDIA Quadro 2000",
+    "vendor_id": 4318,
+    "device_id": 3544,
+    "vendor_name": "NVIDIA",
+    "dedicated_vram_mb": 979,
+    "shared_sys_mb": 32717,
+    "spec_source": "NVIDIA Driver API (nvcuda.dll)",
+    "arch_label": "NVIDIA sm_21 (4 SMs x 48 cores)",
+    "sm_or_cu_count": 4,
+    "compute_units_total": 192,
+    "shader_clock_ghz": 1.251,
+    "core_clock_mhz": 625.5,
+    "mem_clock_mhz": 1304.0,
+    "bus_width_bits": 128,
+    "driver_l2_kb": 256,
+    "shared_sram_per_block_kb": 48,
+    "peak_gflops": 480.38,
+    "peak_vram_bw_gbs": 41.73,
+    "peak_sram_bw_gbs": 160.13,
+    "peak_l2_bw_gbs": 80.1,
+    "peak_pcie_bw_gbs": 8.0,
+    "detected_cliffs_kb": [
+      {
+        "tier": "L1 Cache",
+        "size_kb": 48
+      },
+      {
+        "tier": "L2 Cache",
+        "size_kb": 256
+      },
+      {
+        "tier": "VRAM (TLB Reach)",
+        "size_kb": 1024
+      }
+    ]
+  },
+  "register_latency_ns": 14.0,
+  "shared_sram_latency_ns": 40.56,
+  "latency_ladder": [
+    {
+      "footprint_kb": 4,
+      "gpu_latency_ns": 54.32,
+      "gpu_shader_cycles": 68.0,
+      "gpu_core_cycles": 34.0,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L1 Cache (<= 48 KB)"
+    },
+    {
+      "footprint_kb": 8,
+      "gpu_latency_ns": 54.34,
+      "gpu_shader_cycles": 68.0,
+      "gpu_core_cycles": 34.0,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L1 Cache (<= 48 KB)"
+    },
+    {
+      "footprint_kb": 12,
+      "gpu_latency_ns": 55.84,
+      "gpu_shader_cycles": 69.9,
+      "gpu_core_cycles": 34.9,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L1 Cache (<= 48 KB)"
+    },
+    {
+      "footprint_kb": 16,
+      "gpu_latency_ns": 55.34,
+      "gpu_shader_cycles": 69.2,
+      "gpu_core_cycles": 34.6,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L1 Cache (<= 48 KB)"
+    },
+    {
+      "footprint_kb": 24,
+      "gpu_latency_ns": 54.26,
+      "gpu_shader_cycles": 67.9,
+      "gpu_core_cycles": 33.9,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L1 Cache (<= 48 KB)"
+    },
+    {
+      "footprint_kb": 32,
+      "gpu_latency_ns": 54.42,
+      "gpu_shader_cycles": 68.1,
+      "gpu_core_cycles": 34.0,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L1 Cache (<= 48 KB)"
+    },
+    {
+      "footprint_kb": 48,
+      "gpu_latency_ns": 54.43,
+      "gpu_shader_cycles": 68.1,
+      "gpu_core_cycles": 34.0,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L1 Cache (<= 48 KB)"
+    },
+    {
+      "footprint_kb": 64,
+      "gpu_latency_ns": 85.89,
+      "gpu_shader_cycles": 107.4,
+      "gpu_core_cycles": 53.7,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L2 Cache (<= 256 KB)"
+    },
+    {
+      "footprint_kb": 96,
+      "gpu_latency_ns": 244.26,
+      "gpu_shader_cycles": 305.6,
+      "gpu_core_cycles": 152.8,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L2 Cache (<= 256 KB)"
+    },
+    {
+      "footprint_kb": 128,
+      "gpu_latency_ns": 252.58,
+      "gpu_shader_cycles": 316.0,
+      "gpu_core_cycles": 158.0,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L2 Cache (<= 256 KB)"
+    },
+    {
+      "footprint_kb": 192,
+      "gpu_latency_ns": 249.24,
+      "gpu_shader_cycles": 311.8,
+      "gpu_core_cycles": 155.9,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L2 Cache (<= 256 KB)"
+    },
+    {
+      "footprint_kb": 256,
+      "gpu_latency_ns": 261.97,
+      "gpu_shader_cycles": 327.7,
+      "gpu_core_cycles": 163.9,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "L2 Cache (<= 256 KB)"
+    },
+    {
+      "footprint_kb": 384,
+      "gpu_latency_ns": 367.83,
+      "gpu_shader_cycles": 460.2,
+      "gpu_core_cycles": 230.1,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "VRAM (TLB Reach) (<= 1024 KB)"
+    },
+    {
+      "footprint_kb": 512,
+      "gpu_latency_ns": 373.61,
+      "gpu_shader_cycles": 467.4,
+      "gpu_core_cycles": 233.7,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "VRAM (TLB Reach) (<= 1024 KB)"
+    },
+    {
+      "footprint_kb": 768,
+      "gpu_latency_ns": 368.2,
+      "gpu_shader_cycles": 460.6,
+      "gpu_core_cycles": 230.3,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "VRAM (TLB Reach) (<= 1024 KB)"
+    },
+    {
+      "footprint_kb": 1024,
+      "gpu_latency_ns": 364.36,
+      "gpu_shader_cycles": 455.8,
+      "gpu_core_cycles": 227.9,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "VRAM (TLB Reach) (<= 1024 KB)"
+    },
+    {
+      "footprint_kb": 2048,
+      "gpu_latency_ns": 499.43,
+      "gpu_shader_cycles": 624.8,
+      "gpu_core_cycles": 312.4,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "Off-Chip VRAM (TLB Miss)"
+    },
+    {
+      "footprint_kb": 4096,
+      "gpu_latency_ns": 502.13,
+      "gpu_shader_cycles": 628.2,
+      "gpu_core_cycles": 314.1,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "Off-Chip VRAM (TLB Miss)"
+    },
+    {
+      "footprint_kb": 8192,
+      "gpu_latency_ns": 530.81,
+      "gpu_shader_cycles": 664.0,
+      "gpu_core_cycles": 332.0,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "Off-Chip VRAM (TLB Miss)"
+    },
+    {
+      "footprint_kb": 16384,
+      "gpu_latency_ns": 495.49,
+      "gpu_shader_cycles": 619.9,
+      "gpu_core_cycles": 309.9,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "Off-Chip VRAM (TLB Miss)"
+    },
+    {
+      "footprint_kb": 32768,
+      "gpu_latency_ns": 505.36,
+      "gpu_shader_cycles": 632.2,
+      "gpu_core_cycles": 316.1,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "Off-Chip VRAM (TLB Miss)"
+    },
+    {
+      "footprint_kb": 65536,
+      "gpu_latency_ns": 499.45,
+      "gpu_shader_cycles": 624.8,
+      "gpu_core_cycles": 312.4,
+      "gpu_sram_reference_ns": 40.56,
+      "gpu_register_reference_ns": 14.0,
+      "regime": "Off-Chip VRAM (TLB Miss)"
+    }
+  ],
+  "bandwidth_ladder": [
+    {
+      "tier": "GPU Shared SRAM (48 KB/Block)",
+      "measured_gbs": 126.23,
+      "theoretical_peak_gbs": 160.13,
+      "utilization_pct": 78.8,
+      "reference_kind": "NVIDIA Driver API (nvcuda.dll)"
+    },
+    {
+      "tier": "GPU On-Die Cache (192 KB WS / ~256 KB)",
+      "measured_gbs": 45.18,
+      "theoretical_peak_gbs": 80.1,
+      "utilization_pct": 56.4,
+      "reference_kind": "NVIDIA Driver API (nvcuda.dll)"
+    },
+    {
+      "tier": "GPU Off-Chip VRAM (128-bit)",
+      "measured_gbs": 35.9,
+      "theoretical_peak_gbs": 41.73,
+      "utilization_pct": 86.0,
+      "reference_kind": "NVIDIA Driver API (nvcuda.dll)"
+    },
+    {
+      "tier": "PCIe Host<->GPU Interconnect",
+      "measured_gbs": 6.38,
+      "theoretical_peak_gbs": 8.0,
+      "utilization_pct": 79.8,
+      "reference_kind": "NVIDIA Driver API (nvcuda.dll)"
+    }
+  ],
+  "roofline_sweep": [
+    {
+      "arithmetic_intensity_flop_per_byte": 0.38,
+      "measured_gflops": 13.21,
+      "theoretical_roofline_gflops": 15.65,
+      "sustained_bandwidth_gbs": 35.23,
+      "theoretical_compute_peak_gflops": 480.38,
+      "theoretical_bandwidth_peak_gbs": 41.73,
+      "efficiency_vs_roofline_pct": 84.4,
+      "regime": "Memory-Bound"
+    },
+    {
+      "arithmetic_intensity_flop_per_byte": 0.62,
+      "measured_gflops": 21.5,
+      "theoretical_roofline_gflops": 26.08,
+      "sustained_bandwidth_gbs": 34.4,
+      "theoretical_compute_peak_gflops": 480.38,
+      "theoretical_bandwidth_peak_gbs": 41.73,
+      "efficiency_vs_roofline_pct": 82.4,
+      "regime": "Memory-Bound"
+    },
+    {
+      "arithmetic_intensity_flop_per_byte": 1.12,
+      "measured_gflops": 38.78,
+      "theoretical_roofline_gflops": 46.95,
+      "sustained_bandwidth_gbs": 34.47,
+      "theoretical_compute_peak_gflops": 480.38,
+      "theoretical_bandwidth_peak_gbs": 41.73,
+      "efficiency_vs_roofline_pct": 82.6,
+      "regime": "Memory-Bound"
+    },
+    {
+      "arithmetic_intensity_flop_per_byte": 2.12,
+      "measured_gflops": 67.99,
+      "theoretical_roofline_gflops": 88.68,
+      "sustained_bandwidth_gbs": 32.0,
+      "theoretical_compute_peak_gflops": 480.38,
+      "theoretical_bandwidth_peak_gbs": 41.73,
+      "efficiency_vs_roofline_pct": 76.7,
+      "regime": "Memory-Bound"
+    },
+    {
+      "arithmetic_intensity_flop_per_byte": 4.12,
+      "measured_gflops": 143.01,
+      "theoretical_roofline_gflops": 172.14,
+      "sustained_bandwidth_gbs": 34.67,
+      "theoretical_compute_peak_gflops": 480.38,
+      "theoretical_bandwidth_peak_gbs": 41.73,
+      "efficiency_vs_roofline_pct": 83.1,
+      "regime": "Memory-Bound"
+    },
+    {
+      "arithmetic_intensity_flop_per_byte": 8.12,
+      "measured_gflops": 287.19,
+      "theoretical_roofline_gflops": 339.06,
+      "sustained_bandwidth_gbs": 35.35,
+      "theoretical_compute_peak_gflops": 480.38,
+      "theoretical_bandwidth_peak_gbs": 41.73,
+      "efficiency_vs_roofline_pct": 84.7,
+      "regime": "Memory-Bound"
+    },
+    {
+      "arithmetic_intensity_flop_per_byte": 16.12,
+      "measured_gflops": 360.68,
+      "theoretical_roofline_gflops": 480.38,
+      "sustained_bandwidth_gbs": 22.37,
+      "theoretical_compute_peak_gflops": 480.38,
+      "theoretical_bandwidth_peak_gbs": 41.73,
+      "efficiency_vs_roofline_pct": 75.1,
+      "regime": "Compute-Bound"
+    },
+    {
+      "arithmetic_intensity_flop_per_byte": 32.12,
+      "measured_gflops": 305.35,
+      "theoretical_roofline_gflops": 480.38,
+      "sustained_bandwidth_gbs": 9.51,
+      "theoretical_compute_peak_gflops": 480.38,
+      "theoretical_bandwidth_peak_gbs": 41.73,
+      "efficiency_vs_roofline_pct": 63.6,
+      "regime": "Compute-Bound"
+    },
+    {
+      "arithmetic_intensity_flop_per_byte": 64.12,
+      "measured_gflops": 384.95,
+      "theoretical_roofline_gflops": 480.38,
+      "sustained_bandwidth_gbs": 6.0,
+      "theoretical_compute_peak_gflops": 480.38,
+      "theoretical_bandwidth_peak_gbs": 41.73,
+      "efficiency_vs_roofline_pct": 80.1,
+      "regime": "Compute-Bound"
+    }
+  ]
+}
